@@ -1,0 +1,266 @@
+.token-display-card {
+  max-width: 580px;
+  margin: 20px auto;
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+}
+
+.token-header-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.success-icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--success-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.check-icon {
+  color: var(--success);
+}
+
+.token-header-banner h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-title);
+}
+
+.token-header-banner p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 380px;
+}
+
+/* Large Token Box */
+.token-code-box {
+  background: linear-gradient(135deg, #1F1B16, #2D2721);
+  color: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 24px rgba(31, 27, 22, 0.2);
+}
+
+.token-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #FFB396;
+}
+
+.token-value-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.token-ticket-icon {
+  color: var(--primary);
+}
+
+.token-code-text {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #FFFFFF;
+  line-height: 1;
+}
+
+.token-sub-info {
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+/* Status Grid */
+.status-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.status-card {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.status-icon.orange {
+  color: var(--primary);
+}
+.status-icon.green {
+  color: var(--success);
+}
+
+.status-card-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.status-card-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-title);
+}
+
+/* Items Summary */
+.order-items-summary {
+  background-color: #FAFAF8;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  text-align: left;
+}
+
+.order-items-summary h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--text-title);
+}
+
+.items-summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-item-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-body);
+}
+
+.summary-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-light);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--text-title);
+}
+
+/* Actions */
+.token-actions-row {
+  display: flex;
+  gap: 12px;
+}
+
+.receipt-btn, .home-btn {
+  flex: 1;
+  padding: 12px 18px;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.receipt-btn {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  color: var(--text-title);
+}
+.receipt-btn:hover {
+  background-color: #EAE3DC;
+}
+
+.home-btn {
+  background-color: var(--dark-bg);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+.home-btn:hover {
+  background-color: var(--dark-hover);
+}
+
+@media (max-width: 580px) {
+  .status-grid {
+    grid-template-columns: 1fr;
+  }
+  .token-code-text {
+    font-size: 2.2rem;
+  }
+  .token-actions-row {
+    flex-direction: column;
+  }
+}
+
+/* Print Receipt Styles - Print ONLY the Order Token & Summary Card */
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  /* Hide everything on the page by default */
+  body * {
+    visibility: hidden;
+  }
+
+  /* Make the token display card and its contents visible */
+  .token-display-card,
+  .token-display-card * {
+    visibility: visible;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Position card at the very top of the printed page */
+  .token-display-card {
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 540px;
+    margin: 0 !important;
+    padding: 24px !important;
+    border: 1.5px solid #000000 !important;
+    border-radius: 16px !important;
+    box-shadow: none !important;
+    background-color: #FFFFFF !important;
+  }
+
+  /* Hide action buttons during print */
+  .token-actions-row {
+    display: none !important;
+  }
+
+  /* Hide header, footer, toast alerts explicitly */
+  .navbar-header,
+  .footer-root,
+  .toast-notification {
+    display: none !important;
+  }
+}

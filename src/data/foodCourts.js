@@ -1,0 +1,800 @@
+export const FOOD_COURTS = [
+  {
+    id: 'southern-foods',
+    name: 'Southern Foods',
+    tagline: 'Fuel Your Day the Southern Way',
+    location: 'Opposite to Football Court',
+    rating: 4.3,
+    reviewCount: '20k+',
+    badgeText: 'SF',
+    badgeColor: '#E8541E',
+    badgeBg: '#FFF0EB',
+    categories: ['Dosa', 'Noodles', 'Biryani', 'Starters'],
+    image: 'https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=600&q=80',
+    banner: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'krishna-canteen',
+    name: 'Krishna Canteen',
+    tagline: 'KC – The Heart of Campus',
+    location: 'Near VV Block',
+    rating: 4.5,
+    reviewCount: '23k+',
+    badgeText: 'KC',
+    badgeColor: '#FFFFFF',
+    badgeBg: '#1F1B16',
+    categories: ['Dosa', 'Noodles', 'Biryani', 'Starters', 'Fresh Juice'],
+    image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80',
+    banner: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'velans-cafe',
+    name: "Velan's Cafe",
+    tagline: "Eat, Chill, Repeat – Velan's Cafe",
+    location: 'Near Gurunath Store',
+    rating: 3.5,
+    reviewCount: '23k+',
+    badgeText: 'VC',
+    badgeColor: '#1F1B16',
+    badgeBg: '#F59E0B',
+    categories: ['Snacks'],
+    image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80',
+    banner: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'chaat-khazana',
+    name: 'Chaat Khazana',
+    tagline: 'Delicious. Affordable — Chaat Khazana',
+    location: 'Near Southern Canteen',
+    rating: 4.5,
+    reviewCount: '23k+',
+    badgeText: 'CK',
+    badgeColor: '#1F1B16',
+    badgeBg: '#EAB308',
+    categories: ['Chaat'],
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80',
+    banner: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=1200&q=80'
+  }
+];
+
+export const MENU_ITEMS = [
+  // --- SOUTHERN FOODS ---
+  {
+    id: 'sf-1',
+    foodCourtId: 'southern-foods',
+    name: 'Plain Dosa',
+    price: 40,
+    rating: 4.7,
+    reviewCount: '1.2k',
+    description: 'Serves 1 | A thin, crispy golden rice crepe served with sambar & chutneys',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-2',
+    foodCourtId: 'southern-foods',
+    name: 'Onion Dosa',
+    price: 55,
+    rating: 4.6,
+    reviewCount: '890',
+    description: 'Serves 1 | Golden thin crepe sprinkled with finely chopped fresh onions and green chilies',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-3',
+    foodCourtId: 'southern-foods',
+    name: 'Podi Dosa',
+    price: 55,
+    rating: 4.8,
+    reviewCount: '1.5k',
+    description: 'Serves 1 | Signature dosa coated with spicy gun-powder (podi) and pure ghee',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-4',
+    foodCourtId: 'southern-foods',
+    name: 'Ghee Dosa',
+    price: 60,
+    rating: 4.9,
+    reviewCount: '2.1k',
+    description: 'Serves 1 | Aromatic roasted rice crepe cooked with generous golden desi ghee',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-5',
+    foodCourtId: 'southern-foods',
+    name: 'Masala Dosa',
+    price: 65,
+    rating: 4.9,
+    reviewCount: '3.4k',
+    description: 'Serves 1 | Classic crispy dosa stuffed with spiced potato and onion mash',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80'
+  },
+  // Noodles Category
+  {
+    id: 'sf-6',
+    foodCourtId: 'southern-foods',
+    name: 'Noodles',
+    price: 50,
+    rating: 4.4,
+    reviewCount: '780',
+    description: 'Serves 1 | Wok-tossed classic vegetable hakka noodles with subtle pepper spices',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-7',
+    foodCourtId: 'southern-foods',
+    name: 'Gobi Noodles',
+    price: 65,
+    rating: 4.6,
+    reviewCount: '1.2k',
+    description: 'Serves 1 | Spicy noodles tossed with crunchy fried Gobi 65 florets',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-8',
+    foodCourtId: 'southern-foods',
+    name: 'Paneer Noodles',
+    price: 70,
+    rating: 4.7,
+    reviewCount: '1.6k',
+    description: 'Serves 1 | Soft noodles stir-fried with seasoned cottage cheese cubes and bell peppers',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-9',
+    foodCourtId: 'southern-foods',
+    name: 'Schezwan Noodles',
+    price: 60,
+    rating: 4.7,
+    reviewCount: '1.9k',
+    description: 'Serves 1 | Spicy Indo-Chinese noodles tossed in garlic red chili Schezwan sauce',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // Biryani Category
+  {
+    id: 'sf-10',
+    foodCourtId: 'southern-foods',
+    name: 'Biryani',
+    price: 50,
+    rating: 4.5,
+    reviewCount: '1.8k',
+    description: 'Serves 1 | Aromatic basmati rice cooked with garden veggies and ground spices',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-11',
+    foodCourtId: 'southern-foods',
+    name: 'Gobi Biryani',
+    price: 65,
+    rating: 4.6,
+    reviewCount: '1.4k',
+    description: 'Serves 1 | Flavorful dum biryani layered with crispy spiced cauliflower florets',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-12',
+    foodCourtId: 'southern-foods',
+    name: 'Paneer Biryani',
+    price: 70,
+    rating: 4.8,
+    reviewCount: '2.3k',
+    description: 'Serves 1 | Fragrant rice layered with tender marinated paneer tikka cubes',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-13',
+    foodCourtId: 'southern-foods',
+    name: 'Hyderabad Biryani',
+    price: 70,
+    rating: 4.8,
+    reviewCount: '3.1k',
+    description: 'Serves 1 | Rich Nizam-style spicy dum biryani served with raita and mirchi ka salan',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // Starters Category
+  {
+    id: 'sf-14',
+    foodCourtId: 'southern-foods',
+    name: 'Mushroom 65',
+    price: 90,
+    rating: 4.6,
+    reviewCount: '820',
+    description: 'Serves 1 | Crispy deep-fried button mushrooms tossed in spicy South Indian 65 masala',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-15',
+    foodCourtId: 'southern-foods',
+    name: 'Gobi 65',
+    price: 85,
+    rating: 4.5,
+    reviewCount: '1.5k',
+    description: 'Serves 1 | Crunchy cauliflower florets marinated in spiced batter and fried to perfection',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-16',
+    foodCourtId: 'southern-foods',
+    name: 'Paneer 65',
+    price: 90,
+    rating: 4.7,
+    reviewCount: '2.1k',
+    description: 'Serves 1 | Soft cottage cheese cubes tossed in spicy yogurt 65 seasoning',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-17',
+    foodCourtId: 'southern-foods',
+    name: 'Baby Corn 65',
+    price: 85,
+    rating: 4.4,
+    reviewCount: '640',
+    description: 'Serves 1 | Tender baby corn fritters tossed with curry leaves and green chilies',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-18',
+    foodCourtId: 'southern-foods',
+    name: 'Chilli Gobi',
+    price: 85,
+    rating: 4.5,
+    reviewCount: '920',
+    description: 'Serves 1 | Crispy gobi tossed in wok with garlic, capsicum, and chili soy sauce',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-19',
+    foodCourtId: 'southern-foods',
+    name: 'Chilli Paneer',
+    price: 90,
+    rating: 4.8,
+    reviewCount: '2.8k',
+    description: 'Serves 1 | Classic Indo-Chinese paneer dish cooked in rich spicy gravy',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'sf-20',
+    foodCourtId: 'southern-foods',
+    name: 'Veg Manchurian',
+    price: 85,
+    rating: 4.6,
+    reviewCount: '1.7k',
+    description: 'Serves 1 | Deep-fried vegetable balls simmered in savory garlic ginger Manchurian sauce',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=600&q=80'
+  },
+
+
+  // --- KRISHNA CANTEEN ---
+  // Dosa Category
+  {
+    id: 'kc-d1',
+    foodCourtId: 'krishna-canteen',
+    name: 'Plain Dosa',
+    price: 40,
+    rating: 4.6,
+    reviewCount: '950',
+    description: 'Serves 1 | Crispy paper-thin South Indian crepe served with coconut chutney & sambar',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-d2',
+    foodCourtId: 'krishna-canteen',
+    name: 'Onion Dosa',
+    price: 55,
+    rating: 4.5,
+    reviewCount: '620',
+    description: 'Serves 1 | Flavorful crepe sprinkled with caramelized onions and curry leaves',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-d3',
+    foodCourtId: 'krishna-canteen',
+    name: 'Podi Dosa',
+    price: 55,
+    rating: 4.8,
+    reviewCount: '1.1k',
+    description: 'Serves 1 | Spicy lentil podi smeared over a hot crispy dosa',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-d4',
+    foodCourtId: 'krishna-canteen',
+    name: 'Ghee Dosa',
+    price: 60,
+    rating: 4.7,
+    reviewCount: '1.4k',
+    description: 'Serves 1 | Rich, golden-roasted crepe cooked with melted clarifying butter',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-d5',
+    foodCourtId: 'krishna-canteen',
+    name: 'Masala Dosa',
+    price: 65,
+    rating: 4.8,
+    reviewCount: '2.5k',
+    description: 'Serves 1 | Traditional crepe packed with savory yellow potato masala filling',
+    category: 'Dosa',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // Noodles Category
+  {
+    id: 'kc-n1',
+    foodCourtId: 'krishna-canteen',
+    name: 'Noodles',
+    price: 50,
+    rating: 4.4,
+    reviewCount: '780',
+    description: 'Serves 1 | Wok-tossed classic vegetable hakka noodles with subtle pepper spices',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-n2',
+    foodCourtId: 'krishna-canteen',
+    name: 'Gobi Noodles',
+    price: 65,
+    rating: 4.6,
+    reviewCount: '1.2k',
+    description: 'Serves 1 | Spicy noodles tossed with crunchy fried Gobi 65 florets',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-n3',
+    foodCourtId: 'krishna-canteen',
+    name: 'Paneer Noodles',
+    price: 70,
+    rating: 4.7,
+    reviewCount: '1.6k',
+    description: 'Serves 1 | Soft noodles stir-fried with seasoned cottage cheese cubes and bell peppers',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-n4',
+    foodCourtId: 'krishna-canteen',
+    name: 'Schezwan Noodles',
+    price: 60,
+    rating: 4.7,
+    reviewCount: '1.9k',
+    description: 'Serves 1 | Spicy Indo-Chinese noodles tossed in garlic red chili Schezwan sauce',
+    category: 'Noodles',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // Biryani Category
+  {
+    id: 'kc-b1',
+    foodCourtId: 'krishna-canteen',
+    name: 'Biryani',
+    price: 50,
+    rating: 4.5,
+    reviewCount: '1.8k',
+    description: 'Serves 1 | Aromatic basmati rice cooked with garden veggies and ground spices',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-b2',
+    foodCourtId: 'krishna-canteen',
+    name: 'Gobi Biryani',
+    price: 65,
+    rating: 4.6,
+    reviewCount: '1.4k',
+    description: 'Serves 1 | Flavorful dum biryani layered with crispy spiced cauliflower florets',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-b3',
+    foodCourtId: 'krishna-canteen',
+    name: 'Paneer Biryani',
+    price: 70,
+    rating: 4.8,
+    reviewCount: '2.3k',
+    description: 'Serves 1 | Fragrant rice layered with tender marinated paneer tikka cubes',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-b4',
+    foodCourtId: 'krishna-canteen',
+    name: 'Hyderabad Biryani',
+    price: 70,
+    rating: 4.8,
+    reviewCount: '3.1k',
+    description: 'Serves 1 | Rich Nizam-style spicy dum biryani served with raita and mirchi ka salan',
+    category: 'Biryani',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // Starters Category
+  {
+    id: 'kc-s1',
+    foodCourtId: 'krishna-canteen',
+    name: 'Mushroom 65',
+    price: 90,
+    rating: 4.6,
+    reviewCount: '820',
+    description: 'Serves 1 | Crispy deep-fried button mushrooms tossed in spicy South Indian 65 masala',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s2',
+    foodCourtId: 'krishna-canteen',
+    name: 'Gobi 65',
+    price: 85,
+    rating: 4.5,
+    reviewCount: '1.5k',
+    description: 'Serves 1 | Crunchy cauliflower florets marinated in spiced batter and fried to perfection',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s3',
+    foodCourtId: 'krishna-canteen',
+    name: 'Paneer 65',
+    price: 90,
+    rating: 4.7,
+    reviewCount: '2.1k',
+    description: 'Serves 1 | Soft cottage cheese cubes tossed in spicy yogurt 65 seasoning',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s4',
+    foodCourtId: 'krishna-canteen',
+    name: 'Baby Corn 65',
+    price: 85,
+    rating: 4.4,
+    reviewCount: '640',
+    description: 'Serves 1 | Tender baby corn fritters tossed with curry leaves and green chilies',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s5',
+    foodCourtId: 'krishna-canteen',
+    name: 'Chilli Mushroom',
+    price: 90,
+    rating: 4.5,
+    reviewCount: '710',
+    description: 'Serves 1 | Stir-fried mushrooms in tangy soy chili garlic sauce with bell peppers',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s6',
+    foodCourtId: 'krishna-canteen',
+    name: 'Chilli Gobi',
+    price: 85,
+    rating: 4.5,
+    reviewCount: '920',
+    description: 'Serves 1 | Crispy gobi tossed in wok with garlic, capsicum, and chili soy sauce',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s7',
+    foodCourtId: 'krishna-canteen',
+    name: 'Chilli Paneer',
+    price: 90,
+    rating: 4.8,
+    reviewCount: '2.8k',
+    description: 'Serves 1 | Classic Indo-Chinese paneer dish cooked in rich spicy gravy',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-s8',
+    foodCourtId: 'krishna-canteen',
+    name: 'Veg Manchurian',
+    price: 85,
+    rating: 4.6,
+    reviewCount: '1.7k',
+    description: 'Serves 1 | Deep-fried vegetable balls simmered in savory garlic ginger Manchurian sauce',
+    category: 'Starters',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // Fresh Juice Category
+  {
+    id: 'kc-j1',
+    foodCourtId: 'krishna-canteen',
+    name: 'Lime Juice',
+    price: 30,
+    rating: 4.5,
+    reviewCount: '1.1k',
+    description: 'Serves 1 | Chilled fresh sweet & salty lemon cooler',
+    category: 'Fresh Juice',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-j2',
+    foodCourtId: 'krishna-canteen',
+    name: 'Watermelon',
+    price: 40,
+    rating: 4.7,
+    reviewCount: '1.9k',
+    description: 'Serves 1 | 100% natural freshly cold-pressed watermelon juice without added sugar',
+    category: 'Fresh Juice',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-j3',
+    foodCourtId: 'krishna-canteen',
+    name: 'Pineapple',
+    price: 40,
+    rating: 4.6,
+    reviewCount: '980',
+    description: 'Serves 1 | Refreshing tangy pineapple juice blended with crushed ice',
+    category: 'Fresh Juice',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-j4',
+    foodCourtId: 'krishna-canteen',
+    name: 'Orange',
+    price: 30,
+    rating: 4.5,
+    reviewCount: '840',
+    description: 'Serves 1 | Freshly squeezed citrus sweet orange juice loaded with Vitamin C',
+    category: 'Fresh Juice',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'kc-j5',
+    foodCourtId: 'krishna-canteen',
+    name: 'Mint Lemon',
+    price: 35,
+    rating: 4.8,
+    reviewCount: '1.4k',
+    description: 'Serves 1 | Zesty lemon cooler crushed with fresh mint leaves and black salt',
+    category: 'Fresh Juice',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // --- VELAN'S CAFE ---
+  {
+    id: 'vc-s1',
+    foodCourtId: 'velans-cafe',
+    name: 'Samosa',
+    price: 12,
+    rating: 4.5,
+    reviewCount: '4.2k',
+    description: 'Serves 1 | Crispy golden pastry shell filled with spiced potato and pea mash',
+    category: 'Snacks',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'vc-s2',
+    foodCourtId: 'velans-cafe',
+    name: 'Masala Vada',
+    price: 10,
+    rating: 4.4,
+    reviewCount: '3.1k',
+    description: 'Serves 1 | Crunchy South Indian chana dal fritter spiced with onions and fennel',
+    category: 'Snacks',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'vc-s3',
+    foodCourtId: 'velans-cafe',
+    name: 'Cutlet',
+    price: 15,
+    rating: 4.5,
+    reviewCount: '2.5k',
+    description: 'Serves 1 | Deep-fried breaded mashed vegetable patty served with tomato ketchup',
+    category: 'Snacks',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'vc-s4',
+    foodCourtId: 'velans-cafe',
+    name: 'Veg Puff',
+    price: 20,
+    rating: 4.6,
+    reviewCount: '3.8k',
+    description: 'Serves 1 | Oven-baked crispy flaky puff pastry filled with savory spiced mixed veggies',
+    category: 'Snacks',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'vc-s5',
+    foodCourtId: 'velans-cafe',
+    name: 'Paneer Puff',
+    price: 25,
+    rating: 4.7,
+    reviewCount: '4.5k',
+    description: 'Serves 1 | Multi-layered golden puff loaded with aromatic spiced cottage cheese',
+    category: 'Snacks',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80'
+  },
+
+  // --- CHAAT KHAZANA ---
+  {
+    id: 'ck-c1',
+    foodCourtId: 'chaat-khazana',
+    name: 'Samosa Chaat',
+    price: 50,
+    rating: 4.7,
+    reviewCount: '2.9k',
+    description: 'Serves 1 | Crushed potato samosas topped with warm chole curry, sweet curd & tangy chutneys',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c2',
+    foodCourtId: 'chaat-khazana',
+    name: 'Sev Chaat',
+    price: 50,
+    rating: 4.5,
+    reviewCount: '1.4k',
+    description: 'Serves 1 | Crisp puris loaded with diced potatoes, onions, tamarind & generous nylon sev',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c3',
+    foodCourtId: 'chaat-khazana',
+    name: 'Aloo Chaat',
+    price: 50,
+    rating: 4.6,
+    reviewCount: '1.8k',
+    description: 'Serves 1 | Crispy fried golden potato cubes tossed in chaat masala, lemon & mint chutney',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c4',
+    foodCourtId: 'chaat-khazana',
+    name: 'Bhel Puri',
+    price: 50,
+    rating: 4.7,
+    reviewCount: '3.1k',
+    description: 'Serves 1 | Crunchy puffed rice mixed with roasted peanuts, veggies, and sweet tangy chutneys',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c5',
+    foodCourtId: 'chaat-khazana',
+    name: 'Pani Puri',
+    price: 45,
+    rating: 4.9,
+    reviewCount: '5.6k',
+    description: 'Serves 1 | 8 hollow crispy puris served with potato sprouts stuffing and iced spicy mint water',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c6',
+    foodCourtId: 'chaat-khazana',
+    name: 'Dahi Puri',
+    price: 55,
+    rating: 4.8,
+    reviewCount: '3.4k',
+    description: 'Serves 1 | 6 crispy puris filled with potatoes, topped with thick sweet curd, tamarind & pomegranates',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c7',
+    foodCourtId: 'chaat-khazana',
+    name: 'Ragda Pattice',
+    price: 60,
+    rating: 4.7,
+    reviewCount: '2.1k',
+    description: 'Serves 1 | Shallow-fried potato patties served over hot white pea gravy with aromatic spices',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80'
+  },
+  {
+    id: 'ck-c8',
+    foodCourtId: 'chaat-khazana',
+    name: 'Papdi Chaat',
+    price: 55,
+    rating: 4.6,
+    reviewCount: '1.9k',
+    description: 'Serves 1 | Flat crispy fried wafers loaded with chickpeas, potatoes, sweet yogurt & mint',
+    category: 'Chaat',
+    isVeg: true,
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80'
+  }
+];
+
+export const STUDENT_PROFILE = {
+  name: 'Alex Rivera',
+  rollNumber: 'CS2026-8942',
+  email: 'alex.rivera@campus.edu',
+  phone: '+91 98765 43210',
+  department: 'Computer Science & Engineering',
+  activeTokens: []
+};

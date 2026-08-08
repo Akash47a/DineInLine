@@ -1,0 +1,45 @@
+:root {
+  /* Primary & Accent Palette */
+  --primary: #E8541E;
+  --primary-hover: #D44412;
+  --primary-light: #FFF0EB;
+  --primary-glow: rgba(232, 84, 30, 0.2);
+
+  /* Dark Elements & CTAs */
+  --dark-bg: #1F1B16;
+  --dark-hover: #2D2721;
+  --dark-muted: #4A443D;
+
+  /* Ratings & Success Status */
+  --success: #4CAF50;
+  --success-light: #E8F5E9;
+  --rating-bg: #4CAF50;
+
+  /* Surfaces & Backgrounds */
+  --bg-page: #FFF8F3;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F7F2EE;
+  --border-light: #EFE8E1;
+
+  /* Typography */
+  --text-title: #1F1B16;
+  --text-body: #4A4843;
+  --text-muted: #8C867E;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(31, 27, 22, 0.04);
+  --shadow-md: 0 6px 20px rgba(31, 27, 22, 0.07);
+  --shadow-lg: 0 12px 36px rgba(31, 27, 22, 0.12);
+  --shadow-primary: 0 8px 24px rgba(232, 84, 30, 0.25);
+
+  /* Border Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Font Families */
+  --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+}
